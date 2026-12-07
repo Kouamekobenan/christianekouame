@@ -1,0 +1,194 @@
+{
+  "nav": {
+    "home": "Accueil",
+    "about": "À propos",
+    "expertise": "Expertise",
+    "services": "Services",
+    "industries": "Secteurs",
+    "globalReach": "Global Reach",
+    "insights": "Insights",
+    "contact": "Contact",
+    "bookCall": "Prendre rendez-vous",
+    "openMenu": "Ouvrir le menu",
+    "closeMenu": "Fermer le menu",
+    "skipToContent": "Aller au contenu principal"
+  },
+  "footer": {
+    "summary": "Votre partenaire stratégique en gestion de la paie, conseil en rémunération et transformation RH pour les organisations exigeantes en Afrique, en Europe et aux États-Unis.",
+    "navigationTitle": "Navigation",
+    "contactTitle": "Contact direct",
+    "cta": "Planifier un échange",
+    "rights": "Tous droits réservés.",
+    "legalNotice": "Mentions légales",
+    "privacyPolicy": "Politique de confidentialité"
+  },
+  "home": {
+    "eyebrow": "INTERNATIONAL PAYROLL & COMPENSATION CONSULTANT",
+    "heroTitleLine1": "La paie maîtrisée.",
+    "heroTitleLine2": "La performance optimisée.",
+    "heroSubtitle": "La paie n'est pas une simple opération administrative : c'est une fonction stratégique au cœur de la performance, de la conformité et de la confiance de votre entreprise.",
+    "ctaPrimary": "Prendre rendez-vous",
+    "ctaSecondary": "Découvrir mon expertise",
+    "scrollCue": "Défiler",
+    "portraitCaption": "Christiane Kouame — Conseil Stratégique Paie & Rémunération",
+    "pillarsEyebrow": "TROIS PILIERS FONDATEURS",
+    "pillarsTitle": "Une approche structurée pour transformer la paie en avantage stratégique",
+    "pillarsIntro": "Chaque mission repose sur un équilibre exigeant entre sécurité juridique, excellence opérationnelle et modernisation technologique.",
+    "pillars": [
+      {
+        "number": "01",
+        "title": "Conformité",
+        "tagline": "Sécuriser vos pratiques",
+        "description": "Maîtriser les obligations légales, sociales et fiscales dans des environnements multi-juridictionnels exigeants, et réduire durablement l'exposition aux risques URSSAF, fiscaux et sociaux."
+      },
+      {
+        "number": "02",
+        "title": "Performance",
+        "tagline": "Optimiser vos processus",
+        "description": "Fiabiliser les cycles de paie, réduire les erreurs et les coûts cachés, structurer la gouvernance et fluidifier la collaboration entre RH, Finance et Direction Générale."
+      },
+      {
+        "number": "03",
+        "title": "Innovation",
+        "tagline": "Digitaliser durablement",
+        "description": "Intégrer les meilleures solutions SIRH et outils Payroll du marché, automatiser les contrôles critiques et doter vos équipes de tableaux de bord décisionnels fiables."
+      }
+    ],
+    "expertiseEyebrow": "DOMAINES D'INTERVENTION",
+    "expertiseTitle": "Cinq expertises complémentaires au service des directions RH et financières",
+    "expertiseCta": "Explorer toute l'expertise",
+    "statsEyebrow": "REPÈRES & EXPÉRIENCE",
+    "stats": [
+      { "value": 10, "prefix": "+", "suffix": " ans", "label": "D'expérience RH & Paie internationale" },
+      { "value": 3, "prefix": "", "suffix": "", "label": "Continents couverts : Afrique, Europe, USA" },
+      { "value": 5, "prefix": "", "suffix": "", "label": "Offres stratégiques sur mesure" },
+      { "value": 100, "prefix": "", "suffix": "%", "label": "Orientation conformité, rigueur et résultats" }
+    ],
+    "globalEyebrow": "PORTÉE INTERNATIONALE",
+    "globalTitle": "Une expertise multi-pays entre Afrique, Europe et États-Unis",
+    "globalBody": "Accompagner des filiales, des groupes internationaux et des entreprises en croissance implique de conjuguer cadres réglementaires locaux et gouvernance groupe unifiée.",
+    "globalCta": "Découvrir Global Reach",
+    "insightsEyebrow": "INSIGHTS & ANALYSES",
+    "insightsTitle": "Regards d'experte sur la paie et la rémunération",
+    "insightsCta": "Lire tous les articles",
+    "finalCtaEyebrow": "DISPONIBLE POUR DE NOUVELLES COLLABORATIONS",
+    "finalCtaTitle": "Votre paie mérite une expertise à la hauteur de vos ambitions.",
+    "finalCtaBody": "Échangeons sur vos enjeux de conformité, d'externalisation, d'audit ou de structuration de votre politique de rémunération.",
+    "finalCtaPrimary": "Prendre rendez-vous",
+    "finalCtaSecondary": "Voir les offres de services"
+  },
+  "about": {
+    "eyebrow": "À PROPOS DE CHRISTIANE KOUAME",
+    "title": "Faire de la paie un avantage stratégique pour les entreprises.",
+    "lead": "Forte de plus de 10 ans d'expérience en ressources humaines, paie et rémunération dans des environnements exigeants et internationaux, j'accompagne les dirigeants et DRH dans la sécurisation et la transformation de leur fonction Payroll.",
+    "convictionEyebrow": "CONVICTION",
+    "convictionQuote": "Derrière chaque bulletin de salaire se trouvent des enjeux humains, financiers, juridiques et organisationnels.",
+    "storyTitle": "Parcours & vision",
+    "storyP1": "Au fil de mes interventions auprès de PME en structuration, de grands comptes et de groupes internationaux opérant entre l'Afrique, l'Europe et les États-Unis, j'ai constaté une constante : la paie est trop souvent cantonnée à un centre de coûts administratif alors qu'elle constitue l'un des principaux leviers de confiance sociale et de pilotage financier.",
+    "storyP2": "Ma démarche associe maîtrise technique approfondie, sens des enjeux business, rigueur réglementaire et vision technologique. Qu'il s'agisse d'auditer un dispositif existant, de piloter une externalisation ou de déployer une solution SIRH/Payroll, chaque recommandation est pensée pour produire des résultats mesurables.",
+    "whyEyebrow": "POURQUOI ME FAIRE CONFIANCE",
+    "whyTitle": "Rigueur, expertise et innovation",
+    "reasons": [
+      "Plus de 10 ans d'expérience RH dans des contextes exigeants et multi-pays",
+      "Double expertise paie opérationnelle et conseil stratégique en rémunération",
+      "Maîtrise des environnements complexes (filiales, croissance rapide, multi-conventions)",
+      "Approche pragmatique orientée résultats, fiabilité et satisfaction client",
+      "Vision moderne associant gouvernance RH, technologie et innovation digitale"
+    ],
+    "downloadCv": "Télécharger le CV (PDF)",
+    "ctaBook": "Discuter de votre projet"
+  },
+  "expertisePage": {
+    "eyebrow": "EXPERTISE MÉTIER",
+    "title": "Cinq leviers d'excellence pour sécuriser et moderniser votre paie",
+    "lead": "De l'exécution opérationnelle à la stratégie de rémunération et à la digitalisation, une maîtrise complète de la chaîne de valeur Payroll.",
+    "ctaTitle": "Besoin d'un diagnostic ciblé ?",
+    "ctaButton": "Planifier un échange"
+  },
+  "servicesPage": {
+    "eyebrow": "OFFRES COMMERCIALES",
+    "title": "Des missions structurées, orientées impact et conformité",
+    "lead": "Cinq offres dédiées aux PME, groupes internationaux, startups en structuration et directions RH qui exigent fiabilité, clarté et résultats.",
+    "viewOffer": "Découvrir l'offre",
+    "problemTitle": "Enjeu client",
+    "approachTitle": "Notre approche",
+    "deliverablesTitle": "Livrables clés",
+    "benefitsTitle": "Bénéfices mesurables",
+    "backToServices": "Toutes les offres",
+    "bookOffer": "Demander un échange sur cette offre"
+  },
+  "industriesPage": {
+    "eyebrow": "SECTEURS ACCOMPAGNÉS",
+    "title": "Une compréhension fine des réalités sectorielles et conventionnelles",
+    "lead": "Chaque secteur impose ses propres contraintes de rémunération, de temps de travail et de conformité sociale. Nous adaptons nos méthodologies à votre modèle opérationnel.",
+    "ctaTitle": "Votre secteur présente des spécificités réglementaires ?",
+    "ctaButton": "Échanger sur votre contexte"
+  },
+  "globalReachPage": {
+    "eyebrow": "AFRICA • EUROPE • USA",
+    "title": "Piloter la complexité de la paie à l'échelle internationale",
+    "lead": "Un accompagnement transcontinental pour harmoniser vos processus de paie, sécuriser vos filiales et structurer votre gouvernance multi-pays.",
+    "selectRegion": "Sélectionner une région",
+    "challengesTitle": "Enjeux clés",
+    "focusTitle": "Interventions types"
+  },
+  "insightsPage": {
+    "eyebrow": "INSIGHTS & PUBLICATIONS",
+    "title": "Analyses et perspectives sur la paie internationale et la rémunération",
+    "lead": "Articles de fond, retours d'expérience et décryptages pour éclairer les décisions des DRH, DAF et dirigeants.",
+    "allTags": "Tous les thèmes",
+    "readArticle": "Lire l'article",
+    "minRead": "min de lecture",
+    "shareLinkedIn": "Partager sur LinkedIn",
+    "relatedTitle": "Articles complémentaires",
+    "backToInsights": "Retour aux Insights",
+    "emptyState": "Aucun article dans cette catégorie pour le moment."
+  },
+  "contactPage": {
+    "eyebrow": "CONTACT & RENDEZ-VOUS",
+    "title": "Votre paie mérite une expertise à la hauteur de vos ambitions.",
+    "lead": "Disponible pour de nouvelles collaborations en Afrique, en Europe et aux États-Unis. Présentez-nous votre besoin ou réservez directement un créneau d'échange.",
+    "formTitle": "Envoyer un message",
+    "bookingTitle": "Prendre rendez-vous en ligne",
+    "bookingSubtitle": "Choisissez un créneau de 30 minutes pour un premier échange confidentiel sur vos enjeux paie et rémunération.",
+    "directTitle": "Coordonnées directes",
+    "fields": {
+      "name": "Nom complet",
+      "namePlaceholder": "Ex. Claire Martin",
+      "email": "Email professionnel",
+      "emailPlaceholder": "vous@entreprise.com",
+      "company": "Entreprise / Organisation",
+      "companyPlaceholder": "Nom de votre société",
+      "need": "Nature du besoin",
+      "needs": {
+        "advisory": "CK Payroll Advisory — Stratégie & Gouvernance",
+        "outsourcing": "CK Payroll Outsourcing — Externalisation",
+        "compensation": "CK Compensation Advisory — Rémunération",
+        "audit": "CK Payroll Audit — Audit & Conformité",
+        "academy": "CK HR & Payroll Academy — Formation",
+        "other": "Autre besoin / Demande générale"
+      },
+      "message": "Votre contexte et vos objectifs",
+      "messagePlaceholder": "Nombre de collaborateurs, pays concernés, échéances ou enjeux prioritaires...",
+      "consent": "J'accepte que mes informations soient traitées pour répondre à ma demande, conformément à la politique de confidentialité.",
+      "submit": "Envoyer la demande",
+      "submitting": "Envoi en cours..."
+    },
+    "successTitle": "Merci pour votre message.",
+    "successBody": "Votre demande a bien été enregistrée. Je vous répondrai sous 24 à 48 heures ouvrées.",
+    "errorGeneric": "Une erreur est survenue lors de l'envoi. Veuillez réessayer ou utiliser la prise de rendez-vous directe.",
+    "openBookingExternal": "Ouvrir le calendrier dans un nouvel onglet"
+  },
+  "notFound": {
+    "eyebrow": "ERREUR 404",
+    "title": "Cette page est introuvable.",
+    "body": "Le lien que vous avez suivi est peut-être obsolète ou la page a été déplacée.",
+    "cta": "Retour à l'accueil"
+  },
+  "error": {
+    "eyebrow": "INCIDENT TECHNIQUE",
+    "title": "Une erreur inattendue est survenue.",
+    "body": "Nous vous invitons à réessayer ou à revenir à la page d'accueil.",
+    "retry": "Réessayer"
+  }
+}

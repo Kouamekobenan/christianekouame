@@ -1,0 +1,194 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "expertise": "Expertise",
+    "services": "Services",
+    "industries": "Industries",
+    "globalReach": "Global Reach",
+    "insights": "Insights",
+    "contact": "Contact",
+    "bookCall": "Book a Consultation",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "skipToContent": "Skip to main content"
+  },
+  "footer": {
+    "summary": "Your strategic partner in international payroll management, compensation advisory, and HR transformation for demanding organizations across Africa, Europe, and the USA.",
+    "navigationTitle": "Navigation",
+    "contactTitle": "Direct Contact",
+    "cta": "Schedule a Discovery Call",
+    "rights": "All rights reserved.",
+    "legalNotice": "Legal Notice",
+    "privacyPolicy": "Privacy Policy"
+  },
+  "home": {
+    "eyebrow": "INTERNATIONAL PAYROLL & COMPENSATION CONSULTANT",
+    "heroTitleLine1": "Payroll Mastered.",
+    "heroTitleLine2": "Performance Optimized.",
+    "heroSubtitle": "Payroll is never merely an administrative routine—it is a strategic function at the very core of your organization's compliance, trust, and financial performance.",
+    "ctaPrimary": "Book a Consultation",
+    "ctaSecondary": "Explore My Expertise",
+    "scrollCue": "Scroll",
+    "portraitCaption": "Christiane Kouame — Strategic Payroll & Compensation Advisory",
+    "pillarsEyebrow": "THREE CORE PILLARS",
+    "pillarsTitle": "A disciplined framework to turn payroll into a strategic advantage",
+    "pillarsIntro": "Every engagement balances regulatory precision, operational excellence, and pragmatic digital modernization.",
+    "pillars": [
+      {
+        "number": "01",
+        "title": "Compliance",
+        "tagline": "Safeguard your operations",
+        "description": "Navigate complex labor, tax, and social security regulations across jurisdictions while systematically reducing audit exposure and statutory risk."
+      },
+      {
+        "number": "02",
+        "title": "Performance",
+        "tagline": "Optimize every cycle",
+        "description": "Eliminate recurring errors and hidden costs, strengthen payroll governance, and align HR, Finance, and Executive leadership around dependable data."
+      },
+      {
+        "number": "03",
+        "title": "Innovation",
+        "tagline": "Modernize with purpose",
+        "description": "Select and deploy modern HRIS and payroll platforms, automate high-risk controls, and equip leaders with clear compensation analytics."
+      }
+    ],
+    "expertiseEyebrow": "AREAS OF EXPERTISE",
+    "expertiseTitle": "Five integrated capabilities built for HR and Finance leaders",
+    "expertiseCta": "Explore Full Expertise",
+    "statsEyebrow": "TRACK RECORD",
+    "stats": [
+      { "value": 10, "prefix": "+", "suffix": " yrs", "label": "International HR & Payroll leadership" },
+      { "value": 3, "prefix": "", "suffix": "", "label": "Continents served: Africa, Europe, USA" },
+      { "value": 5, "prefix": "", "suffix": "", "label": "Tailored strategic service lines" },
+      { "value": 100, "prefix": "", "suffix": "%", "label": "Commitment to rigor, compliance & results" }
+    ],
+    "globalEyebrow": "GLOBAL REACH",
+    "globalTitle": "Cross-border payroll leadership across Africa, Europe, and the USA",
+    "globalBody": "Supporting multi-entity groups and high-growth companies requires combining deep local statutory rigor with unified global governance.",
+    "globalCta": "Explore Global Reach",
+    "insightsEyebrow": "INSIGHTS & PERSPECTIVES",
+    "insightsTitle": "Executive viewpoints on payroll and compensation",
+    "insightsCta": "Read All Insights",
+    "finalCtaEyebrow": "AVAILABLE FOR NEW ENGAGEMENTS",
+    "finalCtaTitle": "Your payroll deserves expertise worthy of your ambitions.",
+    "finalCtaBody": "Let us discuss your compliance, outsourcing, audit, or compensation strategy priorities.",
+    "finalCtaPrimary": "Book a Consultation",
+    "finalCtaSecondary": "Explore Service Offerings"
+  },
+  "about": {
+    "eyebrow": "ABOUT CHRISTIANE KOUAME",
+    "title": "Turning payroll into a lasting strategic advantage.",
+    "lead": "With over 10 years of HR, payroll, and compensation experience in demanding international environments, I advise executives and HR leaders on securing and modernizing their payroll function.",
+    "convictionEyebrow": "CORE CONVICTION",
+    "convictionQuote": "Behind every payslip lie human, financial, legal, and organizational stakes that shape a company's credibility.",
+    "storyTitle": "Background & Vision",
+    "storyP1": "Across engagements with scaling SMEs, established enterprises, and multinational groups operating between Africa, Europe, and the United States, one pattern stands out: payroll is too often treated as a back-office cost center when it is in fact a cornerstone of employee trust and financial control.",
+    "storyP2": "My approach combines technical mastery, commercial awareness, statutory discipline, and digital foresight. Whether auditing an existing setup, steering an outsourcing transition, or implementing a new HRIS/payroll platform, every recommendation is built for measurable outcomes.",
+    "whyEyebrow": "WHY PARTNER WITH CK GLOBAL",
+    "whyTitle": "Rigor, Expertise, and Innovation",
+    "reasons": [
+      "10+ years of HR and international payroll experience in demanding environments",
+      "Dual fluency in operational payroll execution and strategic compensation advisory",
+      "Proven mastery of multi-entity, multi-country, and high-growth contexts",
+      "Results-driven methodology anchored in accuracy and client satisfaction",
+      "Forward-looking vision uniting HR governance, technology, and digital innovation"
+    ],
+    "downloadCv": "Download Executive CV (PDF)",
+    "ctaBook": "Discuss Your Mandate"
+  },
+  "expertisePage": {
+    "eyebrow": "CORE EXPERTISE",
+    "title": "Five pillars of mastery to secure and elevate your payroll function",
+    "lead": "From day-to-day execution to global compensation design and digital transformation, comprehensive command of the entire payroll value chain.",
+    "ctaTitle": "Looking for a targeted diagnostic?",
+    "ctaButton": "Schedule a Call"
+  },
+  "servicesPage": {
+    "eyebrow": "SERVICE OFFERINGS",
+    "title": "Structured advisory built for compliance, clarity, and impact",
+    "lead": "Five tailored offerings designed for SMEs, multinational groups, scaling startups, and HR leaders demanding precision and dependability.",
+    "viewOffer": "Explore Offering",
+    "problemTitle": "Client Challenge",
+    "approachTitle": "Our Approach",
+    "deliverablesTitle": "Key Deliverables",
+    "benefitsTitle": "Measurable Benefits",
+    "backToServices": "All Service Offerings",
+    "bookOffer": "Request a Consultation on This Offering"
+  },
+  "industriesPage": {
+    "eyebrow": "INDUSTRIES SERVED",
+    "title": "Sector-specific fluency across complex regulatory frameworks",
+    "lead": "Every industry carries distinct compensation models, collective agreements, and statutory realities. Our frameworks adapt directly to your operating model.",
+    "ctaTitle": "Operating in a highly regulated sector?",
+    "ctaButton": "Discuss Your Context"
+  },
+  "globalReachPage": {
+    "eyebrow": "AFRICA • EUROPE • USA",
+    "title": "Navigating international payroll complexity with confidence",
+    "lead": "Cross-continental advisory to harmonize payroll operations, secure local entities, and build scalable multi-country governance.",
+    "selectRegion": "Select a region",
+    "challengesTitle": "Key Regional Stakes",
+    "focusTitle": "Typical Engagements"
+  },
+  "insightsPage": {
+    "eyebrow": "INSIGHTS & PUBLICATIONS",
+    "title": "Executive perspectives on international payroll and compensation",
+    "lead": "In-depth articles, field lessons, and regulatory briefings crafted for CHROs, CFOs, and business leaders.",
+    "allTags": "All Topics",
+    "readArticle": "Read Article",
+    "minRead": "min read",
+    "shareLinkedIn": "Share on LinkedIn",
+    "relatedTitle": "Related Articles",
+    "backToInsights": "Back to Insights",
+    "emptyState": "No articles available under this topic yet."
+  },
+  "contactPage": {
+    "eyebrow": "CONTACT & BOOKING",
+    "title": "Your payroll deserves expertise worthy of your ambitions.",
+    "lead": "Available for new engagements across Africa, Europe, and the USA. Share your priorities below or book a confidential discovery call directly.",
+    "formTitle": "Send a Message",
+    "bookingTitle": "Book a Consultation Online",
+    "bookingSubtitle": "Select a 30-minute slot for a confidential initial conversation regarding your payroll or compensation objectives.",
+    "directTitle": "Direct Details",
+    "fields": {
+      "name": "Full Name",
+      "namePlaceholder": "e.g. Claire Martin",
+      "email": "Work Email",
+      "emailPlaceholder": "you@company.com",
+      "company": "Company / Organization",
+      "companyPlaceholder": "Organization name",
+      "need": "Area of Focus",
+      "needs": {
+        "advisory": "CK Payroll Advisory — Strategy & Governance",
+        "outsourcing": "CK Payroll Outsourcing — Managed Execution",
+        "compensation": "CK Compensation Advisory — Rewards Strategy",
+        "audit": "CK Payroll Audit — Risk & Compliance",
+        "academy": "CK HR & Payroll Academy — Training",
+        "other": "Other Inquiry / General Request"
+      },
+      "message": "Your Context & Objectives",
+      "messagePlaceholder": "Headcount, countries covered, timeline, or key priorities...",
+      "consent": "I agree to have my information processed to respond to my inquiry in accordance with the privacy policy.",
+      "submit": "Submit Inquiry",
+      "submitting": "Sending..."
+    },
+    "successTitle": "Thank you for reaching out.",
+    "successBody": "Your inquiry has been received. I will respond within 24 to 48 business hours.",
+    "errorGeneric": "Something went wrong while sending your message. Please try again or use the online booking calendar.",
+    "openBookingExternal": "Open booking calendar in a new tab"
+  },
+  "notFound": {
+    "eyebrow": "ERROR 404",
+    "title": "This page could not be found.",
+    "body": "The link you followed may be outdated or the page has been moved.",
+    "cta": "Return Home"
+  },
+  "error": {
+    "eyebrow": "TECHNICAL NOTICE",
+    "title": "An unexpected error occurred.",
+    "body": "Please try again or return to the homepage.",
+    "retry": "Try Again"
+  }
+}

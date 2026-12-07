@@ -1,0 +1,40 @@
+<svg width="800" height="1000" viewBox="0 0 800 1000" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="800" y2="1000" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1A2E46"/>
+      <stop offset="55%" stop-color="#14263B"/>
+      <stop offset="100%" stop-color="#0C1725"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="220" y1="220" x2="580" y2="780" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#D1B27B"/>
+      <stop offset="50%" stop-color="#B8975A"/>
+      <stop offset="100%" stop-color="#E6D3A8"/>
+    </linearGradient>
+    <radialGradient id="halo" cx="400" cy="360" r="320" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#D1B27B" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#14263B" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="800" height="1000" fill="url(#bg)"/>
+  <circle cx="400" cy="360" r="320" fill="url(#halo)"/>
+
+  <!-- Subtle architectural arches -->
+  <path d="M90 940V380C90 208.8 228.8 70 400 70C571.2 70 710 208.8 710 380V940" stroke="url(#gold)" stroke-opacity="0.24" stroke-width="1.2"/>
+  <path d="M125 940V380C125 228.1 248.1 105 400 105C551.9 105 675 228.1 675 380V940" stroke="url(#gold)" stroke-opacity="0.12" stroke-width="1"/>
+
+  <!-- Refined editorial silhouette -->
+  <circle cx="400" cy="340" r="96" fill="#203751" stroke="url(#gold)" stroke-opacity="0.45" stroke-width="1.5"/>
+  <path d="M210 780C210 620 292 520 400 520C508 520 590 620 590 780V1000H210V780Z" fill="#203751" stroke="url(#gold)" stroke-opacity="0.4" stroke-width="1.5"/>
+
+  <!-- Centered CK Monogram watermark -->
+  <g opacity="0.9">
+    <rect x="336" y="276" width="128" height="128" rx="2" stroke="url(#gold)" stroke-width="1.6"/>
+    <path d="M398 312C391 307 381 307 373 312C363 318 358 329 358 340C358 351 363 362 373 368C381 373 391 373 398 368" stroke="url(#gold)" stroke-width="3.2" stroke-linecap="square"/>
+    <path d="M408 308V372" stroke="url(#gold)" stroke-width="3.2" stroke-linecap="square"/>
+    <path d="M439 309L409 340L441 371" stroke="url(#gold)" stroke-width="3.2" stroke-linecap="square"/>
+  </g>
+
+  <text x="400" y="848" text-anchor="middle" fill="#E6D3A8" font-family="Georgia, serif" font-size="22" letter-spacing="6">CHRISTIANE KOUAME</text>
+  <text x="400" y="882" text-anchor="middle" fill="#AFC1D4" font-family="Arial, sans-serif" font-size="11" letter-spacing="4">PORTRAIT EXÉCUTIF — PLACEHOLDER</text>
+</svg>

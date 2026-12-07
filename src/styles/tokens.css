@@ -1,0 +1,98 @@
+/* ==========================================================================
+   Design Tokens — CHRISTIANE KOUAME (CK Global)
+   Never hardcode hex values inside components; always reference tokens.
+   ========================================================================== */
+
+:root {
+  /* Midnight Blue Scale (Primary: #14263B -> 900) */
+  --navy-50: #eef2f6;
+  --navy-100: #d5dfe9;
+  --navy-200: #afc1d4;
+  --navy-300: #829cb9;
+  --navy-400: #59799c;
+  --navy-500: #3c5c80;
+  --navy-600: #2b4665;
+  --navy-700: #203751;
+  --navy-800: #1a2e46;
+  --navy-900: #14263b;
+  --navy-950: #0c1725;
+
+  /* Champagne Gold Scale (Primary: #D1B27B -> 500) */
+  --gold-50: #fbf8f1;
+  --gold-100: #f4ebd8;
+  --gold-200: #e6d3a8;
+  --gold-300: #dbc28f;
+  --gold-400: #d6ba84;
+  --gold-500: #d1b27b;
+  --gold-600: #b8975a;
+  --gold-700: #7a5e2b; /* WCAG AA >= 5.3:1 on #F4F1EA */
+  --gold-800: #5e471e;
+  --gold-900: #423114;
+
+  /* Ivory Scale (Primary: #F4F1EA -> 100) */
+  --ivory-50: #faf8f4;
+  --ivory-100: #f4f1ea;
+  --ivory-200: #e9e3d6;
+  --ivory-300: #dcd3c0;
+  --ivory-400: #cabda4;
+  --ivory-500: #b3a286;
+  --ivory-600: #938166;
+  --ivory-700: #74644d;
+  --ivory-800: #574a38;
+  --ivory-900: #3a3124;
+
+  /* Charcoal Scale (Primary: #333333 -> 800) */
+  --charcoal-50: #f6f6f6;
+  --charcoal-100: #e7e7e7;
+  --charcoal-200: #d1d1d1;
+  --charcoal-300: #b0b0b0;
+  --charcoal-400: #888888;
+  --charcoal-500: #6d6d6d;
+  --charcoal-600: #5d5d5d;
+  --charcoal-700: #4a4a4a;
+  --charcoal-800: #333333;
+  --charcoal-900: #1f1f1f;
+
+  /* Premium Gold Gradient (reserved for monogram & fine accents) */
+  --gradient-gold: linear-gradient(135deg, #d1b27b 0%, #b8975a 50%, #e6d3a8 100%);
+
+  /* Semantic Tokens */
+  --surface-dark: var(--navy-900);
+  --surface-dark-elevated: var(--navy-800);
+  --surface-dark-deep: var(--navy-950);
+  --surface-light: var(--ivory-100);
+  --surface-light-elevated: var(--ivory-50);
+  --surface-light-muted: var(--ivory-200);
+
+  --ink-on-dark: var(--ivory-100);
+  --ink-on-dark-muted: var(--navy-200);
+  --ink-on-light: var(--navy-900);
+  --ink-body-light: var(--charcoal-800);
+  --ink-muted-light: var(--charcoal-600);
+
+  --accent-gold: var(--gold-500);
+  --accent-gold-hover: var(--gold-200);
+  --accent-gold-on-light: var(--gold-700);
+
+  --border-dark: rgba(209, 178, 123, 0.22);
+  --border-dark-strong: rgba(209, 178, 123, 0.48);
+  --border-light: rgba(20, 38, 59, 0.14);
+  --border-light-strong: rgba(20, 38, 59, 0.28);
+
+  /* Fluid Type Scale */
+  --text-display: clamp(2.5rem, 5.2vw, 4.75rem);
+  --text-h1: clamp(2.15rem, 4vw, 3.75rem);
+  --text-h2: clamp(1.75rem, 3vw, 2.75rem);
+  --text-h3: clamp(1.3rem, 2vw, 1.75rem);
+  --text-lead: clamp(1.0625rem, 1.35vw, 1.25rem);
+  --text-body: clamp(0.95rem, 1vw, 1.05rem);
+  --text-eyebrow: 0.75rem;
+
+  /* Spacing & Radii */
+  --radius-xs: 2px;
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 16px;
+  --container-max: 80rem;
+  --header-height: 5rem;
+}
