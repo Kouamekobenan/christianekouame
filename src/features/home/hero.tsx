@@ -31,19 +31,19 @@ export function Hero() {
         className="pointer-events-none absolute inset-y-0 right-[8%] hidden lg:block w-px bg-[var(--gold-500)]/10"
       />
 
-      <Container className="relative z-10 py-14 sm:py-20 lg:py-24">
-        <div className="grid items-center gap-12 lg:grid-cols-12 lg:gap-10">
+      <Container className="relative z-10 py-8 sm:py-12 lg:py-16">
+        <div className="grid items-center gap-8 lg:grid-cols-12 lg:gap-10">
           {/* Editorial Copy Column */}
-          <div className="lg:col-span-7 space-y-7">
+          <div className="lg:col-span-7 space-y-4 sm:space-y-5">
             <motion.p
               initial={reduced ? false : { opacity: 0, y: 12 }}
               animate={reduced ? undefined : { opacity: 1, y: 0 }}
               transition={{ duration: 0.55, ease: MOTION_EASE.editorial }}
-              className="eyebrow inline-flex items-center gap-3 text-[var(--gold-500)]"
+              className="eyebrow inline-flex items-center gap-2.5 text-[var(--gold-500)]"
             >
               <span
                 aria-hidden="true"
-                className="inline-block h-px w-8 bg-[var(--gold-500)]"
+                className="inline-block h-px w-6 sm:w-8 bg-[var(--gold-500)]"
               />
               {t("eyebrow")}
             </motion.p>
@@ -51,10 +51,10 @@ export function Hero() {
             <SplitText
               as="h1"
               lines={[t("heroTitleLine1"), t("heroTitleLine2")]}
-              className="font-serif text-[length:var(--text-display)] font-medium leading-[1.05] text-[var(--ivory-100)]"
+              className="font-serif text-[length:var(--text-display)] font-medium leading-[1.06] text-[var(--ivory-100)]"
             />
 
-            <GoldDivider width="medium" tone="dark" />
+            <GoldDivider width="short" tone="dark" />
 
             <motion.p
               initial={reduced ? false : { opacity: 0, y: 14 }}
@@ -64,7 +64,7 @@ export function Hero() {
                 duration: 0.65,
                 ease: MOTION_EASE.editorial,
               }}
-              className="font-serif text-xl sm:text-2xl italic text-[var(--gold-200)]"
+              className="font-serif text-lg sm:text-xl italic text-[var(--gold-200)]"
             >
               « {siteConfig.baseline} »
             </motion.p>
@@ -90,12 +90,12 @@ export function Hero() {
                 duration: 0.6,
                 ease: MOTION_EASE.editorial,
               }}
-              className="flex flex-wrap items-center gap-4 pt-2"
+              className="flex flex-wrap items-center gap-3 sm:gap-4 pt-1"
             >
               <Magnetic>
                 <Link
                   href="/contact"
-                  className="inline-flex h-13 items-center gap-2.5 rounded-[var(--radius-xs)] border border-[var(--gold-500)] bg-[var(--gold-500)] px-8 font-sans text-xs font-semibold uppercase tracking-[0.18em] text-[var(--navy-950)] hover:bg-[var(--gold-200)] transition-colors"
+                  className="inline-flex h-11 sm:h-12 items-center gap-2 rounded-[var(--radius-xs)] border border-[var(--gold-500)] bg-[var(--gold-500)] px-5 sm:px-7 font-sans text-[11px] sm:text-xs font-semibold uppercase tracking-[0.16em] text-[var(--navy-950)] hover:bg-[var(--gold-200)] transition-colors"
                 >
                   <span>{t("ctaPrimary")}</span>
                   <ArrowUpRight className="h-4 w-4" />
@@ -105,7 +105,7 @@ export function Hero() {
               <Magnetic strength={0.16}>
                 <Link
                   href="/expertise"
-                  className="inline-flex h-13 items-center gap-2.5 rounded-[var(--radius-xs)] border border-[var(--border-dark-strong)] px-7 font-sans text-xs font-semibold uppercase tracking-[0.18em] text-[var(--ivory-100)] hover:border-[var(--gold-500)] hover:text-[var(--gold-200)] transition-colors"
+                  className="inline-flex h-11 sm:h-12 items-center gap-2 rounded-[var(--radius-xs)] border border-[var(--border-dark-strong)] px-5 sm:px-6 font-sans text-[11px] sm:text-xs font-semibold uppercase tracking-[0.16em] text-[var(--ivory-100)] hover:border-[var(--gold-500)] hover:text-[var(--gold-200)] transition-colors"
                 >
                   <span>{t("ctaSecondary")}</span>
                   <ArrowRight className="h-4 w-4" />
@@ -117,12 +117,12 @@ export function Hero() {
               initial={reduced ? false : { opacity: 0 }}
               animate={reduced ? undefined : { opacity: 1 }}
               transition={{ delay: 0.7, duration: 0.6 }}
-              className="pt-4 flex flex-wrap items-center justify-between gap-4 border-t border-[var(--border-dark)]"
+              className="pt-3 flex flex-wrap items-center justify-between gap-3 border-t border-[var(--border-dark)]"
             >
               <span className="eyebrow text-[var(--gold-200)]">
                 {siteConfig.regionsLabel}
               </span>
-              <span className="inline-flex items-center gap-2 font-sans text-[11px] uppercase tracking-[0.22em] text-[var(--ink-on-dark-muted)]">
+              <span className="hidden sm:inline-flex items-center gap-2 font-sans text-[11px] uppercase tracking-[0.22em] text-[var(--ink-on-dark-muted)]">
                 <span>{t("scrollCue")}</span>
                 <motion.span
                   animate={reduced ? undefined : { y: [0, 5, 0] }}
@@ -140,7 +140,7 @@ export function Hero() {
 
           {/* Executive Portrait Column */}
           <div className="lg:col-span-5 flex justify-center lg:justify-end">
-            <Parallax offset={22} className="w-full max-w-[430px]">
+            <Parallax offset={18} className="w-full max-w-[230px] sm:max-w-[290px] lg:max-w-[350px]">
               <ExecutivePortrait
                 alt="Christiane Kouame — International Payroll & Compensation Consultant"
                 priority

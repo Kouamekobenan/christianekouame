@@ -55,7 +55,7 @@ export default async function GlobalReachPage({
         ])}
       />
 
-      <section className="bg-[var(--navy-900)] text-[var(--ivory-100)] py-16 lg:py-24 bg-grain">
+      <section className="bg-[var(--navy-900)] text-[var(--ivory-100)] py-10 sm:py-12 lg:py-16 bg-grain">
         <Container className="space-y-12">
           <div>
             <Breadcrumbs

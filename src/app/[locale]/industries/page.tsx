@@ -53,7 +53,7 @@ export default async function IndustriesPage({
         ])}
       />
 
-      <section className="bg-[var(--navy-900)] text-[var(--ivory-100)] py-16 lg:py-24 bg-grain">
+      <section className="bg-[var(--navy-900)] text-[var(--ivory-100)] py-10 sm:py-12 lg:py-16 bg-grain">
         <Container>
           <Breadcrumbs
             tone="dark"

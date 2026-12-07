@@ -17,19 +17,20 @@ export function Logo({
 }: LogoProps) {
   return (
     <span
-      className={cn("inline-flex items-center gap-3.5 select-none", className)}
+      className={cn("inline-flex items-center gap-2.5 sm:gap-3.5 select-none", className)}
       aria-label={`${siteConfig.brandName} — ${siteConfig.shortName}`}
     >
       <Monogram
-        size={variant === "monogram" ? 42 : 40}
+        size={variant === "monogram" ? 38 : 34}
         tone={tone === "dark" ? "gold" : "dark"}
         animated={animated}
+        className="w-8 h-8 sm:w-9 sm:h-9"
       />
       {variant === "horizontal" ? (
         <span className="flex flex-col leading-none">
           <span
             className={cn(
-              "font-serif text-base sm:text-lg font-medium tracking-[0.14em]",
+              "font-serif text-sm sm:text-base font-medium tracking-[0.12em] sm:tracking-[0.14em]",
               tone === "dark"
                 ? "text-[var(--ivory-100)]"
                 : "text-[var(--navy-900)]"
@@ -39,7 +40,7 @@ export function Logo({
           </span>
           <span
             className={cn(
-              "mt-1 font-sans text-[9px] sm:text-[10px] font-semibold uppercase tracking-[0.26em]",
+              "hidden sm:block mt-1 font-sans text-[9px] font-semibold uppercase tracking-[0.24em]",
               tone === "dark"
                 ? "text-[var(--gold-500)]"
                 : "text-[var(--gold-700)]"

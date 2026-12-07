@@ -128,7 +128,7 @@ export default async function InsightDetailPage({
       />
 
       <article>
-        <header className="bg-[var(--navy-900)] text-[var(--ivory-100)] py-16 lg:py-24 bg-grain">
+        <header className="bg-[var(--navy-900)] text-[var(--ivory-100)] py-10 sm:py-12 lg:py-16 bg-grain">
           <Container size="narrow" className="space-y-6">
             <Breadcrumbs
               tone="dark"

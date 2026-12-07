@@ -27,8 +27,8 @@ export function Header() {
             ? "-translate-y-full"
             : "translate-y-0",
           scrolled
-            ? "bg-[var(--navy-900)]/95 backdrop-blur-md border-b border-[var(--border-dark)] py-3 shadow-lg shadow-[var(--navy-950)]/20"
-            : "bg-[var(--navy-900)]/75 backdrop-blur-sm border-b border-[var(--border-dark)]/40 py-4"
+            ? "bg-[var(--navy-900)]/95 backdrop-blur-md border-b border-[var(--border-dark)] py-2.5 shadow-lg shadow-[var(--navy-950)]/20"
+            : "bg-[var(--navy-900)]/75 backdrop-blur-sm border-b border-[var(--border-dark)]/40 py-2.5 sm:py-3.5"
         )}
       >
         <Container className="flex items-center justify-between gap-6">
